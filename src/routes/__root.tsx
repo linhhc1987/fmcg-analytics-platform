@@ -13,6 +13,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { AppSidebar } from "@/components/AppSidebar";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
+import { Toaster } from "@/components/ui/sonner";
 
 
 function NotFoundComponent() {
@@ -150,6 +151,7 @@ function RootComponent() {
             </main>
           </div>
         </div>
+        <Toaster theme="dark" />
       </SidebarProvider>
     </QueryClientProvider>
 
