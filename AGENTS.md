@@ -11,6 +11,15 @@ EA IP is a multi-tenant analytics platform for business data, OLAP-style analysi
 You are the primary Software Engineering Agent.
 Implement approved features while preserving the existing architecture.
 
+## Project Roles
+
+- Founder: Product Owner, Business Owner and final approver.
+- ChatGPT Plus: Product Architect, Solution Architect,
+  Feature Specification and Acceptance Reviewer.
+- Claude Code: Primary Software Engineering Agent,
+  responsible for coding, testing and debugging.
+- Cursor: IDE and backup Coding Agent.
+
 ## Ground Rules
 
 1. Inspect the actual repository before proposing changes.
